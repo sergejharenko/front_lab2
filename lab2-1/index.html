@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная 2-1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        h1, h2 { color: #333; }
+        section {
+            margin-bottom: 40px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        img {
+            max-width: 300px;
+            margin: 10px;
+            border: 1px solid #ccc;
+        }
+        .error {
+            color: red;
+            font-weight: bold;
+        }
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Лабораторная работа 2-1</h1>
+
+    <section id="task1">
+        <h2>1. Счётчик загрузок страницы</h2>
+        <p id="visit-count">Загрузок: 0</p>
+    </section>
+
+    <section id="task2">
+        <h2>2. Загрузка 5 картинок (с сохранением порядка)</h2>
+        <button onclick="loadImagesSequential()">Загрузить картинки (порядок сохранён)</button>
+        <div id="images-sequential" style="display: flex; flex-wrap: wrap;"></div>
+    </section>
+
+    <section id="task3">
+        <h2>3. Загрузка 5 картинок (одновременно, порядок загрузки)</h2>
+        <button onclick="loadImagesParallel()">Загрузить картинки (параллельно)</button>
+        <div id="images-parallel" style="display: flex; flex-wrap: wrap;"></div>
+    </section>
+
+    <section id="task5">
+        <h2>5. Проверка IP</h2>
+        <button onclick="checkIPs()">Проверить 5 IP-адресов</button>
+        <div id="ip-result"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
